@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="titulo">Manejo del Dom con JS</h1>
+    <br>
+    Nombre: <input type="text" onchange="convertir(this)"> <!--El elemento this, hace referencia a la etiqueta que lo contiene, por lo tanto al pasarlo como argumento, lo que obtiene la funcion es la etiqueta al completo-->
+    <script>
+        function convertir(nombreInput){
+            nombreInput.value = nombreInput.value.toUpperCase() 
+        } //en el paramtro de nombreInput, estamos obteniendo el argumento de this, osea la etiqueta de input, por esa razon para cambiar su valor, justamente accedemos al value, en vez de usar el innerHTML, ya que eso se utiliza para elementos segun referencia id, clase, o ese tipo de cosas
+    </script>
+</body>
+</html>

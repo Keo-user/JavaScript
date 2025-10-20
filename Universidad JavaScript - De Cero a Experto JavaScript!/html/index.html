@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo DOM con JavaScript </title>
+    <style>
+        .azul{
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="cabecero" class="azul">Ejemplo con JavaScript</h1>
+    <p id="parrafo" class="azul">Hola</p>
+    <p id="parrafo2" class="azul">otro parrafo</p>
+
+    <script>
+        let parrafos = document.querySelectorAll('p.azul');
+        console.log(`nro.parrafos: ${parrafos.length}`)
+        for(let x = 0; x < parrafos.length; x++){
+            console.log(`${x+1} - ${parrafos[x].innerHTML}`);
+        }
+    </script>
+</body>
+</html>
